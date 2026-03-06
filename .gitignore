@@ -1,0 +1,17 @@
+# Logs
+logs
+*.log
+
+# Dependencies
+**/node_modules
+
+# Build
+dist
+dist-ssr
+
+# Environment
+.env
+*.local
+
+# Editor
+.vscode/

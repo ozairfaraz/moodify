@@ -1,13 +1,13 @@
-import './App.css'
-import FaceExpression from './features/expression/components/FaceExpression'
+import router from "./app.routes";
+import { RouterProvider } from "react-router";
+import { AuthProvider } from "./features/auth/auth.context";
 
 function App() {
-
   return (
-    <>
-      <FaceExpression />
-    </>
-  )
+    <AuthProvider>
+      <RouterProvider router={router} />
+    </AuthProvider>
+  );
 }
 
-export default App
+export default App;

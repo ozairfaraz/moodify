@@ -28,7 +28,7 @@ export default function FaceExpression() {
   }, []);
 
   return (
-    <div style={{ textAlign: "center" }}>
+    <div className="flex flex-col items-center gap-3 mt-10">
       <video
         ref={videoRef}
         style={{ width: "400px", borderRadius: "12px" }}
@@ -36,6 +36,7 @@ export default function FaceExpression() {
       />
       <h2>{expression}</h2>
       <button
+      className="bg-fuchsia-300 px-3 py-2 text-neutral-900 rounded shadow-xl border border-white/90 w-fit"
         onClick={() => detect({ landmarkerRef, videoRef, setExpression })}
       >
         Detect expression
