@@ -49,7 +49,7 @@ async function getSongs(req, res) {
   try {
     const { mood } = req.query;
     const songs = await songModel.findOne({
-      mood,
+      mood: mood,
     });
     res.status(200).json({
       message: "Songs retrieved successfully",
